@@ -1,0 +1,32 @@
+DESTINO LATINO — INSTALLATION ET PREMIÈRE SÉANCE
+
+Sur ordinateur, décompresse l’archive puis ouvre index.html dans ton navigateur. Tu peux également utiliser le fichier autonome Destino_Latino.html livré séparément. Tout le contenu pédagogique est inclus. Ouvrir un fichier directement convient à la découverte ; l’installation comme application et le cache géré nécessitent une adresse HTTPS ou localhost.
+
+Publier gratuitement sur GitHub Pages
+1. Connecte-toi sur https://github.com et crée un nouveau dépôt public nommé destino-latino. La gratuité de GitHub Pages avec GitHub Free s’applique aux dépôts publics.
+2. Sur la page de ce dépôt, choisis « uploading an existing file » ou Add file → Upload files. Sélectionne les fichiers décompressés de l’archive. index.html, app.js, data.js, style.css, sw.js, manifest.webmanifest, andes.webp et les deux icônes PNG doivent se trouver ensemble à la racine du dépôt. Confirme avec Commit changes. Le fichier .nojekyll peut être masqué par ton ordinateur ; l’application utilise des noms de fichiers compatibles avec le déploiement standard.
+3. Dans Settings → Pages → Build and deployment, choisis Deploy from a branch, puis main et / (root) et Save. Si ta branche principale porte un autre nom, sélectionne-la.
+4. Quand Settings → Pages affiche le lien du site publié, ouvre-le. La présence de l’écran « Salutations » confirme le lancement. N’envoie jamais ta sauvegarde personnelle de progression dans le dépôt public.
+
+Sur iPhone
+Ouvre l’adresse publiée dans Safari. Dans Partager, choisis Sur l’écran d’accueil (ou Ajouter à l’écran d’accueil). Active « Ouvrir comme app web » si Safari propose l’option. Lance l’icône, ouvre Progression et attends la confirmation « Cours téléchargés pour une utilisation hors ligne ». Fais cette première ouverture en ligne depuis l’icône.
+
+Sur ordinateur
+Dans Chrome ou Edge, ouvre l’adresse publiée puis l’action d’installation dans le menu du navigateur ou dans la barre d’adresse. Les navigateurs qui ne proposent pas cette action peuvent utiliser la version web dans un onglet.
+
+Commencer
+Pour un premier contact, ouvre Premiers pas depuis l’accueil : sons, alphabet, nombres, heures et questions. Le diagnostic te propose un point de départ. Le bouton Ouvrir la séance donne accès à cinq activités de 45 minutes au total. Le chrono est facultatif. Marque chaque activité achevée puis valide la séance. Les mois de cours se terminent aux semaines 4, 8, 13, 17, 21, 26, 30, 35, 39, 43, 47 et 52. Le jour 365 est consacré à une soutenance.
+
+Changer d’appareil ou reprendre la V2
+Dans Progression, exporte le fichier JSON. Sur l’autre appareil, ouvre Progression et importe-le. Confirme le remplacement. Une V2 utilisée dans le même espace de stockage du navigateur peut être reprise automatiquement. Les notes orales écrites sont sauvegardées. Une piste audio doit être téléchargée depuis l’activité avant d’en sortir.
+
+Contenu et évaluation
+Les 4 000 cartes distinctes comprennent 1 037 entrées lexicales, 520 groupes à l’infinitif et 2 443 phrases en contexte, dont des variations guidées de structures. Les 52 scènes, 12 dossiers de bilan mensuel, 6 dossiers longs d’ingénierie et les ressources d’initiation complètent le lexique. Les contrôles distinguent le score des réponses fermées et l’autoévaluation des productions libres. Les résultats servent de repères pédagogiques pour viser B2. Le test initial et le bilan final ne délivrent pas de certification.
+
+Audio et stockage
+Le moteur vocal sélectionne si possible une voix d’espagnol latino-américain installée sur ton système. La voix et sa disponibilité hors ligne dépendent de l’appareil. L’enregistrement utilise le microphone après autorisation. La grille d’autoévaluation accompagne la production sans donner de note automatique de prononciation. Des transcriptions sont disponibles. La progression se conserve dans le navigateur ou l’application installée. Une suppression des données ou une navigation privée peut l’effacer. L’export permet de la transférer et de la restaurer.
+
+Références
+GitHub Docs — https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site
+RAE et ASALE, Diccionario panhispánico de dudas, « voseo » — https://www.rae.es/dpd/voseo
+Conseil de l’Europe, niveaux du CECR — https://www.coe.int/en/web/common-european-framework-reference-languages/level-descriptions
